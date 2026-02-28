@@ -1,0 +1,104 @@
+{
+  "setup": {
+    "title": "Set up your profile",
+    "subtitle": "Tell us about your style so we can personalize your experience.",
+    "steps": ["About you", "Style interests", "Details"],
+    "step1": {
+      "title": "About you",
+      "displayName": {
+        "label": "Display name",
+        "placeholder": "How should we call you?"
+      },
+      "bio": {
+        "label": "Bio",
+        "placeholder": "A short intro about yourself..."
+      },
+      "nextButton": "Continue"
+    },
+    "step2": {
+      "title": "What styles speak to you?",
+      "subtitle": "Pick 3-5 fashion interests.",
+      "counter": "{count}/5 selected",
+      "nextButton": "Continue"
+    },
+    "step3": {
+      "title": "A few more details",
+      "subtitle": "Optional — helps us give better recommendations.",
+      "height": {
+        "label": "Height (cm)",
+        "placeholder": "e.g. 175"
+      },
+      "bodyType": {
+        "label": "Body type",
+        "placeholder": "Select body type"
+      },
+      "submitButton": "Complete setup",
+      "submittingButton": "Setting up...",
+      "skipButton": "Skip for now"
+    },
+    "validation": {
+      "displayNameRequired": "Display name is required",
+      "displayNameMinLength": "Display name must be at least 2 characters",
+      "displayNameMaxLength": "Display name must be at most 50 characters",
+      "bioMaxLength": "Bio must be at most 160 characters",
+      "fashionInterestsMin": "Select at least 3 style interests",
+      "fashionInterestsMax": "You can select up to 5 interests",
+      "hairColorInvalid": "Please enter a valid hex color (e.g., #8B4513)"
+    }
+  },
+  "edit": {
+    "title": "Edit profile",
+    "subtitle": "Update your profile information.",
+    "saveButton": "Save changes",
+    "savingButton": "Saving...",
+    "cancelButton": "Cancel"
+  },
+  "view": {
+    "editButton": "Edit profile",
+    "joinedLabel": "Joined",
+    "interestsLabel": "Style interests",
+    "detailsLabel": "Details",
+    "heightLabel": "Height",
+    "bodyTypeLabel": "Body type"
+  },
+  "fashionInterestLabels": {
+    "streetwear": "Streetwear",
+    "minimalist": "Minimalist",
+    "vintage": "Vintage",
+    "bohemian": "Bohemian",
+    "athleisure": "Athleisure",
+    "preppy": "Preppy",
+    "grunge": "Grunge",
+    "classic": "Classic",
+    "avant-garde": "Avant-Garde",
+    "cottagecore": "Cottagecore",
+    "techwear": "Techwear",
+    "casual": "Casual",
+    "formal": "Formal",
+    "y2k": "Y2K",
+    "scandinavian": "Scandinavian",
+    "punk": "Punk",
+    "romantic": "Romantic",
+    "sportswear": "Sportswear",
+    "luxury": "Luxury",
+    "sustainable": "Sustainable",
+    "old-money": "Old Money",
+    "dark-academia": "Dark Academia",
+    "coastal": "Coastal"
+  },
+  "bodyTypeLabels": {
+    "ectomorph": "Ectomorph",
+    "mesomorph": "Mesomorph",
+    "endomorph": "Endomorph",
+    "hourglass": "Hourglass",
+    "pear": "Pear",
+    "apple": "Apple",
+    "rectangle": "Rectangle",
+    "inverted-triangle": "Inverted Triangle"
+  },
+  "hairTypeLabels": {
+    "straight": "Straight",
+    "curly": "Curly",
+    "wavy": "Wavy"
+  }
+}
